@@ -1,4 +1,4 @@
-Helpful commands learned:
+Helpful commands used in this lab:
 * whoami
 * hostname
 * ipconfig
