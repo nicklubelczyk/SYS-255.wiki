@@ -9,3 +9,7 @@ Helpful commands used in this lab:
 * hostname
 * ipconfig
 * tracert (-h to set max hops)
+
+Tech Terms:
+PfSense
+(https://docs.netgate.com/pfsense/en/latest/general/index.html)
