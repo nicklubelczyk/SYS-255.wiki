@@ -1,4 +1,4 @@
-This lab I configured my virtual firewall and virtual workstation with the champlain college network in order for my VM's to reach the internet and network properly. This included settings it's upstream WAN, LAN addresses, and configuring PfSense (the firewall we used). This would be a good lab to go back to whenever I need to configure I firewall.
+This lab I configured my virtual firewall and virtual workstation with the champlain college network in order for my VM's to reach the internet and to function in their own local network. This included settings it's upstream WAN, LAN addresses, and configuring PfSense (the firewall we used). This would be a good lab to go back to whenever I need to configure I firewall.
 
 Helpful commands used in this lab:
 * whoami
