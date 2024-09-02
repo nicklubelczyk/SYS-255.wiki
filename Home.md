@@ -1,1 +1,4 @@
-Welcome to the SYS-255 wiki!
+My tech journal for System Admin & Network Services
+
+
+Week 1:
