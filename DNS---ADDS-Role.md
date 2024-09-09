@@ -1,5 +1,5 @@
 ###  Server Manager:
-Program included in Windows Server. Basically the one stop shop for everything you'd want to do on your server.
+Very important program included in Windows Server. Basically the one stop shop for everything you'd want to do on your server.
 
 ### Things We Used In Server Manager During This Lab:
 * Active Directory Domain Services - Used to create the domain and the DNS for it.
