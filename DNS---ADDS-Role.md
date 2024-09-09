@@ -12,3 +12,4 @@ Program included in Windows Server. Basically the one stop shop for everything y
 ### Helpful Things to Remember:
 * When setting up a domain, Your DNS server points to 127.0.0.1 instead of your default gateway!
 * Anytime you want to add a new system to the domain, make sure the DNS points to the server!!!
+* Once a pc is added to the domain, there are now going to be 2 different types of credentials: Local and Domain. Local credentials are logins that only work on that pc, while domain can be used on any pc that is connected to the domain.
