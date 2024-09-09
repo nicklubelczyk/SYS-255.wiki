@@ -8,3 +8,7 @@ Program included in Windows Server. Basically the one stop shop for everything y
 
 ### New commands used:
 * nslookup
+
+### Helpful Things to Remember:
+* When setting up a domain, Your DNS server points to 127.0.0.1 instead of your default gateway!
+* Anytime you want to add a new system to the domain, make sure the DNS points to the server!!!
