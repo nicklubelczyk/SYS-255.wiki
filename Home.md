@@ -6,3 +6,4 @@ Week 1:
 [Virtual Firewall and Windows 10 Configuration](https://github.com/nicklubelczyk/SYS-255/wiki/Virtual-Firewall-and-Windows-10-Configuration)
 
 Week 2:
+[ADDS and DNS](https://github.com/nicklubelczyk/SYS-255/wiki/DNS---ADDS-Role)
