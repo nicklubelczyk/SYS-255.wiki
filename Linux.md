@@ -19,4 +19,4 @@ Used to configure the network of the linux machine, very useful and better than 
 
 
 ### Problems I Occurred During This Lab
-Do NOT used firefox on vcenter!!!! When I connected to my linux machine on vcenter it would read "SHIFT + 2" as a @ symbol and instead just inputted it as 2. When connecting to server's use chrome or edge or anything other than firefox!
+Do NOT use firefox on vcenter!!!! When I connected to my linux machine on vcenter it would read "SHIFT + 2" as a @ symbol and instead just inputted it as 2. When connecting to server's use chrome or edge or anything other than firefox!
