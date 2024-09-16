@@ -11,6 +11,11 @@ Used to configure the network of the linux machine, very useful and better than 
 * cd - change directory
 * SSH - to remote in to the linux machine command line
 
+### New Linux Commands:
+* chmod - allows you to change the permissions of files or directories. You can choose what groups or users have read and/or write permissions.
+* df - shows your disk usage. useful to see how much space each of your files and directories take up.
+* rsync - syncs the files and folder between 2 inputted directories. Really cool that a syncing software is bundled into Linux.
+
 
 
 ### Problems I Occurred During This Lab
