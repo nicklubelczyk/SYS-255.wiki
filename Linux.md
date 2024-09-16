@@ -1,7 +1,7 @@
 In this lab I configured my Linux server by connecting to the domain, creating a new admin user, and accessing it's command line remotely using SSH. This lab would be good to go back to if I forgot linux fundamentals.
 
 ### nmtui
-Used to configure the network of the linux machine, very useful and better than doing it by commands!!!
+Used to configure the network of the linux machine, very useful and better than doing it by commands!!! By running nmtui in the command line you get a GUI where you can add IP address, gateway, dns, domain, and even change your hostname.
 
 
 ### Commands We Learned:
