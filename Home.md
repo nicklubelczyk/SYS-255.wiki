@@ -12,3 +12,11 @@ Week 2:
 Week 3:
 
 [Linux](https://github.com/nicklubelczyk/SYS-255/wiki/Linux)
+
+Week 4:
+
+[DHCP](https://github.com/nicklubelczyk/SYS-255/wiki/DHCP)
+
+[How To Secure SSH Root Access](https://github.com/nicklubelczyk/SYS-255/wiki/How-To-Secure-SSH-Root-Access)
+
+[How To Set File Permissions](https://github.com/nicklubelczyk/SYS-255/wiki/How-To-Set-File-Permissions)
