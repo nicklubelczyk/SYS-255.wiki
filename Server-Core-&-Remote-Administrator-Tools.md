@@ -1,4 +1,5 @@
-
+### New Command Used
+* sconfig - a command and "GUI" that can be used to config network settings through CMD in windows, especially when you have a server without a desktop environment.
 
 ### Other Types of Servers
 So far in this class we've talked about ADDS and DNS servers, DHCP servers, and now file servers, but what other servers could a domain have? I did some research and here are a few.
