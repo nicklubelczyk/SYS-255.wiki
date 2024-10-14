@@ -1,1 +1,11 @@
-sd
+
+
+### How To Create a GPO for Shared Drive
+1. Go to Group Policy Manager on the Active Directory Server.
+2. Find the Organizational Unit you want to access the shared drive.
+3. Right click and select the option "Create a GPO in this domain..."
+4. Give it a name and create it.
+5. Right click it and click edit.
+6. Go to User Configuration, Preferences, Windows Settings, Drive Maps in that new window.
+7. Right click and click New, then Mapped Drive
+8. Select create, link the map directory, pick a drive letter, and apply and ok.
