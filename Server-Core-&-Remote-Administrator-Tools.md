@@ -1,5 +1,13 @@
 
 
+### Other Types of Servers
+So far in this class we've talked about ADDS and DNS servers, DHCP servers, and now file servers, but what other servers could a domain have? I did some research and here are a few.
+* Web Servers
+* Print Servers
+* Email Servers
+* Cloud Servers
+* Database Servers
+
 ### How To Create a GPO for Shared Drive
 1. Go to Group Policy Manager on the Active Directory Server.
 2. Find the Organizational Unit you want to access the shared drive.
