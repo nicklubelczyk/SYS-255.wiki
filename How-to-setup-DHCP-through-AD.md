@@ -1,3 +1,6 @@
+This is how to set up a DHCP server remotely through a Domain Controller, as it's much easier than trying to configure it through the file servers command line.
+
+
 1. Go to Server Manager
 2. Click manage, and then Add Roles and Features
 3. Select what ever server you want to be the DHCP server
