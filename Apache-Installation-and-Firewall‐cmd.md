@@ -1,0 +1,12 @@
+### How to install Apache on Linux and configure the firewall to allow for http/s ports
+1. Install the httpd daemon by running:
+sudo yum install httpd
+
+2. Enable httpd by running:
+sudo systemctl enable httpd
+
+3. Start the httpd daemon by running:
+sudo systemctl start httpd
+
+4. Add firewall exceptions for the Apache ports 80 and 443 by running:
+firewall-cmd --add-port=80/tcp --permanent and firewall-cmd --add-port=443/tcp --permanent
