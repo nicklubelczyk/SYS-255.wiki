@@ -1,3 +1,9 @@
+### Httpd
+service on linux that allows you to host a website on a server, in this lab we use html and php.
+
+* HTML - HyperText Markup Language. Language commonly used to create websites and display it's contents.
+* PHP - Hypertext Preprocessor. It's used as an embedded scripting language for HTML.
+
 ### How to install Apache on Linux and configure the firewall to allow for http/s ports
 1. Install the httpd daemon by running:
 sudo yum install httpd
