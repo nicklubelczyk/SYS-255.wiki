@@ -9,4 +9,7 @@ sudo systemctl enable httpd
 sudo systemctl start httpd
 
 4. Add firewall exceptions for the Apache ports 80 and 443 by running:
-firewall-cmd --add-port=80/tcp --permanent and firewall-cmd --add-port=443/tcp --permanent
+firewall-cmd --add-port=80/tcp --permanent
+firewall-cmd --add-port=443/tcp --permanent
+
+5. Apache is all set! You can access the test page by typing the hostname or ip address into the search bar!
